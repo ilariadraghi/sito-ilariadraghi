@@ -53,3 +53,6 @@ footer{border-top:1px solid var(--ink);padding:34px 0;font:400 .74rem/1.8 Lato,s
 .duo .main{width:68%}.duo .main.land{width:86%}
 .dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--ink)}.dock a{flex:1;text-align:center;padding:14px;font:700 .7rem Lato,sans-serif;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink)}.dock a.p{background:var(--sage-d);color:#fff}body{padding-bottom:50px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;translate:none}html{scroll-behavior:auto}}
+
+#contatti .wrap{text-align:center}#contatti .row{justify-content:center}
+#contatti h2{justify-content:center}#contatti h2::before,#contatti h2::after{display:none}#contatti .lead{margin-left:auto;margin-right:auto}#contatti .note{margin-top:14px}
