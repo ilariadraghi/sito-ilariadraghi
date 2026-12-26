@@ -21,7 +21,7 @@ nav a:hover{border-color:var(--ink)}nav .navbtn{border:1px solid var(--ink);padd
 .sec{position:relative;overflow-x:clip;padding:100px 0}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.top-al{align-items:start}
 .kicker,.num{display:block;font:700 .72rem Lato,sans-serif;letter-spacing:.3em;text-transform:uppercase;margin:0 0 6px}
 h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;text-transform:uppercase;line-height:1;margin:0}
-h1 .big{display:block;font-size:clamp(2.8rem,5vw,4.6rem);letter-spacing:.01em;margin-top:16px}h1 .sub{display:block;font:400 .76rem/1.6 Lato,sans-serif;letter-spacing:.3em;margin-top:26px}
+h1 .big{display:block;font-size:clamp(2.8rem,5vw,4.6rem);letter-spacing:.01em;margin-top:16px}h1 .sub{display:block;font:700 .76rem/1.6 Lato,sans-serif;letter-spacing:.3em;margin-top:26px}
 h2{font-size:clamp(2.6rem,5vw,4.2rem);display:flex;align-items:center;gap:22px;margin:8px 0 38px}h2::after{content:"";height:1px;background:var(--ink);flex:1;max-width:340px}
 h3{font:700 .76rem Lato,sans-serif;letter-spacing:.22em;text-transform:uppercase;margin:0 0 8px}.mt{margin-top:2.2em}
 .lead{font-size:1.25rem;max-width:34em}.note{font-size:.88rem;color:var(--mut)}
